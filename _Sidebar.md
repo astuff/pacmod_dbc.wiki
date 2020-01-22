@@ -1,4 +1,7 @@
 ## DBC Versions ##
+* [Change Log](https://github.com/astuff/pacmod_dbc/blob/7.2.0/changelog.md)
+* [7.2.0 Protocol](https://github.com/astuff/pacmod_dbc/blob/7.2.0/user_can_protocol.md)
+* [7.2.0 Messages](http://htmlpreview.github.io/?https://raw.githubusercontent.com/astuff/pacmod_dbc/7.2.0/doc/dbc_description.html)
 * [7.1.0 Protocol](https://github.com/astuff/pacmod_dbc/blob/7.1.0/user_can_protocol.md)
 * [7.1.0 Messages](http://htmlpreview.github.io/?https://raw.githubusercontent.com/astuff/pacmod_dbc/7.1.0/doc/dbc_description.html)
 * [7.0.0 Protocol](https://github.com/astuff/pacmod_dbc/blob/7.0.0/user_can_protocol.md)
