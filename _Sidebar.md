@@ -1,5 +1,5 @@
 ## DBC Versions ##
-* [Change Log](https://github.com/astuff/pacmod_dbc/doc/blob/11.5.0/changelog.md)
+* [Change Log](https://github.com/astuff/pacmod_dbc/blob/11.5.0/doc/changelog.md)
 * [11.5.0 Protocol](https://github.com/astuff/pacmod_dbc/doc/blob/11.5.0/user_can_protocol.md)
 * [11.5.0 Messages](http://htmlpreview.github.io/?https://raw.githubusercontent.com/astuff/pacmod_dbc/11.5.0/doc/dbc_description.html)
 * [11.4.0 Protocol](https://github.com/astuff/pacmod_dbc/blob/11.4.0/user_can_protocol.md)
