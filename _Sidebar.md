@@ -1,7 +1,7 @@
 ## DBC Versions ##
 * [Change Log](https://github.com/astuff/pacmod_dbc/blob/12.0.0/doc/changelog.md)
-* [12.0.0 Protocol (Oct 14, 2021)](https://github.com/astuff/pacmod_dbc/blob/12.0.0/doc/user_can_protocol.md)
-* [12.0.0 Messages (Oct 14, 2021)](http://htmlpreview.github.io/?https://raw.githubusercontent.com/astuff/pacmod_dbc/12.0.0/doc/dbc_description.html)
+* [12.0.0 Protocol (Oct 4, 2021)](https://github.com/astuff/pacmod_dbc/blob/12.0.0/doc/user_can_protocol.md)
+* [12.0.0 Messages (Oct 4, 2021)](http://htmlpreview.github.io/?https://raw.githubusercontent.com/astuff/pacmod_dbc/12.0.0/doc/dbc_description.html)
 * [11.6.0 Protocol](https://github.com/astuff/pacmod_dbc/blob/11.6.0/doc/user_can_protocol.md)
 * [11.6.0 Messages](http://htmlpreview.github.io/?https://raw.githubusercontent.com/astuff/pacmod_dbc/11.6.0/doc/dbc_description.html)
 * [11.5.0 Protocol](https://github.com/astuff/pacmod_dbc/blob/11.5.0/doc/user_can_protocol.md)
