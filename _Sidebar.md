@@ -1,5 +1,7 @@
 ## DBC Versions ##
-* [Change Log](https://github.com/astuff/pacmod_dbc/blob/14.0.0/doc/changelog.md)
+* [Change Log](https://github.com/astuff/pacmod_dbc/blob/14.1.0/doc/changelog.md)
+* [14.1.0 Protocol (Nov 16, 2023)](https://github.com/astuff/pacmod_dbc/blob/14.1.0/doc/user_can_protocol.md)
+* [14.1.0 Messages (Nov 16, 2023)](http://htmlpreview.github.io/?https://raw.githubusercontent.com/astuff/pacmod_dbc/14.1.0/doc/dbc_description.html)
 * [14.0.0 Protocol (Aug 21, 2023)](https://github.com/astuff/pacmod_dbc/blob/14.0.0/doc/user_can_protocol.md)
 * [14.0.0 Messages (Aug 21, 2023)](http://htmlpreview.github.io/?https://raw.githubusercontent.com/astuff/pacmod_dbc/14.0.0/doc/dbc_description.html)
 * [13.2.0 Protocol (Jun 11, 2023)](https://github.com/astuff/pacmod_dbc/blob/13.2.0/doc/user_can_protocol.md)
